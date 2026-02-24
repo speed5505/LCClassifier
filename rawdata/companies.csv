@@ -1,0 +1,950 @@
+name,slug,questionCount
+Meta,facebook,1388
+Uber,uber,378
+Amazon,amazon,1939
+Google,google,2220
+Bloomberg,bloomberg,1172
+Microsoft,microsoft,1351
+Apple,apple,354
+Oracle,oracle,340
+LinkedIn,linkedin,179
+TikTok,tiktok,382
+Salesforce,salesforce,191
+Adobe,adobe,223
+tcs,tcs,219
+Snap,snapchat,100
+IBM,ibm,171
+Citadel,citadel,97
+Goldman Sachs,goldman-sachs,270
+Visa,visa,125
+Airbnb,airbnb,64
+DoorDash,doordash,87
+Intuit,intuit,72
+Snowflake,snowflake,104
+Nvidia,nvidia,136
+Capital One,capital-one,57
+J.P. Morgan,jpmorgan,78
+Pinterest,pinterest,48
+Walmart Labs,walmart-labs,152
+eBay,ebay,61
+Netflix,netflix,30
+Roblox,roblox,55
+PayPal,paypal,107
+Databricks,databricks,31
+Expedia,expedia,55
+Infosys,infosys,159
+Atlassian,atlassian,62
+ByteDance,bytedance,64
+Tesla,tesla,46
+Yandex,yandex,134
+Cisco,cisco,85
+Waymo,waymo,18
+DE Shaw,de-shaw,124
+Zoho,zoho,178
+Palantir Technologies,palantir-technologies,30
+OpenAI,openai,15
+Yahoo,yahoo,62
+Qualcomm,qualcomm,57
+X,twitter,53
+Lyft,lyft,25
+Two Sigma,two-sigma,19
+MathWorks,mathworks,32
+Accenture,accenture,144
+ServiceNow,servicenow,78
+Rubrik,rubrik,37
+Stripe,stripe,11
+Anduril,anduril,43
+Palo Alto Networks,palo-alto-networks,40
+Agoda,agoda,46
+Morgan Stanley,morgan-stanley,53
+Robinhood,robinhood,15
+Rippling,rippling,22
+Jane Street,jane-street,13
+SAP,sap,45
+Deloitte,deloitte,38
+Spotify,spotify,14
+Flipkart,flipkart,117
+Nutanix,nutanix,68
+Affirm,affirm,12
+Docusign,docusign,34
+Booking.com,bookingcom,14
+SoFi,sofi,15
+Block,square,12
+Coinbase,coinbase,11
+Hudson River Trading,hrt,8
+Samsung,samsung,69
+EPAM Systems,epam-systems,51
+MongoDB,mongodb,20
+Coupang,coupang,53
+PhonePe,phonepe,102
+Confluent,confluent,10
+Intel,intel,26
+Dropbox,dropbox,23
+Hubspot,hubspot,12
+Twilio,twilio,9
+Optiver,optiver,6
+Akuna Capital,akuna-capital,16
+Arista Networks,arista-networks,42
+Grammarly,grammarly,26
+Pure Storage,pure-storage,8
+Alibaba,alibaba,6
+Datadog,datadog,16
+Cloudflare,cloudflare,11
+Swiggy,swiggy,41
+Arcesium,arcesium,17
+General Motors,general-motors,10
+BlackRock,blackrock,14
+Cognizant,cognizant,44
+Roku,roku,17
+American Express,american-express,24
+Quora,quora,20
+Upstart,upstart,7
+Grab,grab,15
+Axon,axon,7
+Squarepoint Capital,squarepoint-capital,24
+Capgemini,capgemini,36
+Sprinklr,sprinklr,42
+Karat,karat,11
+Huawei,huawei,20
+Zillow,zillow,2
+Reddit,reddit,5
+Wayfair,wayfair,21
+Qualtrics,qualtrics,5
+Aurora,aurora,10
+Cohesity,cohesity,3
+Autodesk,autodesk,34
+Twitch,twitch,7
+Rivian,rivian,9
+Instacart,instacart,11
+Dell,dell,11
+CrowdStrike,crowdstrike,13
+Barclays,barclays,14
+Verkada,verkada,19
+Splunk,splunk,16
+Juspay,juspay,16
+Epic Systems,epic-systems,16
+Zoox,zoox,7
+AMD,amd,15
+Deutsche Bank,deutsche-bank,21
+Zomato,zomato,29
+Myntra,myntra,24
+Turing,turing,39
+VMware,vmware,8
+Box,box,7
+Asana,asana,4
+Meesho,meesho,44
+MakeMyTrip,makemytrip,24
+Tekion,tekion,23
+Siemens,siemens,26
+Nuro,nuro,17
+Wells Fargo,wells-fargo,24
+Millennium,millennium,11
+Gusto,gusto,5
+Shopify,shopify,7
+PornHub,pornhub,9
+SIG,sig,10
+ZScaler,zscaler,17
+Indeed,indeed,7
+Shopee,shopee,10
+GoDaddy,godaddy,5
+Audible,audible,5
+HashedIn,hashedin,32
+IXL,ixl,18
+Tinkoff,tinkoff,24
+Disney,disney,12
+Citigroup,citi,3
+Jump Trading,jump-trading,4
+Workday,workday,6
+Okta,okta,20
+HCL,hcl,13
+Zynga,zynga,3
+IMC,imc,7
+Cruise,cruise-automation,2
+Wipro,wipro,19
+Coursera,coursera,9
+UiPath,uipath,14
+The Trade Desk,the-trade-desk,6
+Tripadvisor,tripadvisor,5
+FactSet,factset,6
+Chewy,chewy,5
+NetApp,netapp,13
+Verily,verily,13
+Warnermedia,warnermedia,9
+Media.net,medianet,33
+Point72,point72,5
+Paytm,paytm,29
+BNY Mellon,bny-mellon,15
+Akamai,akamai,8
+Fidelity,fidelity,4
+Mastercard,mastercard,10
+Electronic Arts,electronic-arts,3
+Flexport,flexport,10
+Duolingo,duolingo,5
+Veeva Systems,veeva,4
+WeRide,weride,11
+Zoom,zoom,3
+Wix,wix,56
+Hotstar,hotstar,2
+Patreon,patreon,4
+Redfin,redfin,2
+Ozon,ozon,13
+Nordstrom,nordstrom,9
+AT&T,at-t,6
+DP world,dp-world,13
+Sony,sony,4
+FreshWorks,freshworks,10
+PayPay,paypay,6
+Moveworks,moveworks,6
+Chime,chime,3
+DRW,drw,4
+Riot Games,riot-games,5
+Tencent,tencent,10
+Nextdoor,nextdoor,4
+HPE,hpe,3
+Deliveroo,deliveroo,6
+McKinsey,mckinsey,2
+Avito,avito,9
+Trilogy,trilogy,7
+Tower Research Capital,tower-research,3
+Ripple,ripple,13
+Motive,keeptruckin,8
+Rakuten,rakuten,9
+Squarespace,squarespace,5
+Virtu Financial,virtu,5
+F5,f5-networks,2
+Nokia,nokia,8
+GE Healthcare,ge-healthcare,5
+AQR Capital Management,aqr-capital-management-llc,5
+athenahealth,athenahealth,8
+Cadence,cadence,7
+Pwc,pwc,4
+Bolt,bolt,6
+C3.ai,c3-ai,9
+Cloudera,cloudera,4
+Bank of America,bank-of-america,2
+Remitly,remitly,5
+Samsara,samsara,5
+Fortinet,fortinet,4
+LiveRamp,liveramp,5
+Tinder,tinder,2
+Comcast,comcast,6
+LTI,lti,6
+NCR,ncr,4
+Yelp,yelp,27
+Boeing,boeing,3
+Criteo,criteo,9
+RBC,rbc,2
+ZS Associates,zs-associates,12
+Github,github,4
+Faire,faire,5
+Mercari,mercari,5
+KLA,kla,9
+Lime,lime,7
+WorldQuant,worldquant,4
+Amdocs,amdocs,3
+Thomson Reuters,thomson-reuters,2
+Fractal Analytics,fractal-analytics,17
+Credit Karma,credit-karma,2
+Guidewire,guidewire,5
+HP,hp,4
+Pure,pure,2
+Slice,slice,2
+ericsson,ericsson,3
+Netskope,netskope,7
+Starbucks,starbucks,2
+Sigmoid,sigmoid,14
+Activision,activision,3
+Nagarro,nagarro,6
+InMobi,inmobi,9
+Nike,nike,13
+Altimetrik,altimetrik,4
+Toast,toast,6
+HSBC,hsbc,6
+Honeywell,honeywell,4
+Amadeus,amadeus,3
+Oscar Health,oscar-health,3
+razorpay,razorpay,13
+jio,jio,7
+Citrix,citrix,6
+LG Electronics,lg-electronics,5
+thoughtspot,thoughtspot,8
+Groww,groww,6
+Synopsys,synopsys,2
+Target,target,8
+Hulu,hulu,5
+Zalando,zalando,4
+Unity,unity,2
+Etsy,etsy,1
+Smartsheet,smartsheet,1
+CRED,cred,2
+Toptal,toptal,2
+Teradata,teradata,3
+Lucid,lucid,7
+Zeta,zeta,35
+ThoughtWorks,thoughtworks,7
+Accolite,accolite,22
+Optum,optum,5
+Canonical,canonical,3
+Hopper,hopper,1
+Tiger Analytics,tiger-analytics,3
+AppFolio,appfolio,3
+Garmin,garmin,6
+Plaid,plaid,2
+Poshmark,poshmark,4
+Brex,brex,0
+CoinDCX,coindcx,4
+Zendesk,zendesk,2
+ThousandEyes,thousandeyes,4
+Virtusa,virtusa,7
+persistent systems,persistent-systems,12
+Philips,philips,2
+Groupon,groupon,2
+DiDi,didi,1
+Airbus SE,airbus,4
+KPMG,kpmg,2
+UBS,ubs,4
+Societe Generale,societe-generale,3
+Navi,navi,4
+BitGo,bitgo,15
+ciena,ciena,2
+josh technology,josh-technology,36
+Alation,alation,0
+Texas Instruments,texas-instruments,4
+Juniper Networks,juniper,0
+Publicis Sapient,publicis-sapient,5
+Luxoft,luxoft,2
+Airtel,airtel,7
+Nykaa,nykaa,4
+ADP,adp,4
+Zopsmart,zopsmart,22
+Careem,careem,5
+oyo,oyo,8
+CVENT,cvent,3
+Sumo Logic,sumologic,3
+Informatica,informatica,3
+Quince,quince,2
+Hive,hive,5
+ShareChat,sharechat,2
+HBO,hbo,1
+Snapdeal,snapdeal,2
+Chargebee,chargebee,1
+Cleartrip,cleartrip,2
+Commvault,commvault,5
+CTC,ctc,1
+Compass,compass,8
+Bloomreach,bloomreach,1
+Discord,discord,1
+Thumbtack,thumbtack,1
+Wayve,wayve,1
+Dream11,dream11,12
+National Instruments,national-instruments,1
+Tesco,tesco,2
+Clari,clari,3
+Druva,druva,1
+PayU,payu,1
+Delhivery,delhivery,4
+Blizzard,blizzard,0
+GE Digital,ge-digital,3
+Discovery,discovery,1
+Garena,garena,2
+MSCI,msci,1
+Addepar,addepar,0
+Braze,braze,2
+General Electric,general-electric,1
+KLA Tencor,kla-tencor,4
+Cashfree,cashfree,6
+Miro,miro,0
+opentext,opentext,6
+LINE,line,3
+Valve,valve,4
+Lowe's,lowe,5
+SOTI,soti,1
+Microstrategy,microstrategy,9
+Bosch,bosch,0
+Wealthfront,wealthfront,1
+Pocket Gems,pocket-gems,15
+tokopedia,tokopedia,2
+Baidu,baidu,11
+Opendoor,opendoor,0
+Schlumberger,schlumberger,1
+Verizon,verizon,6
+OPPO,oppo,2
+McAfee,mcafee,1
+GoTo,goto,1
+Tableau,tableau,1
+AppDynamics,appdynamics,2
+FAST,fast,1
+MAQ Software,maq-software,9
+Caterpillar,caterpillar,1
+Wish,wish,5
+Dialpad,dialpad,3
+Pony.ai,ponyai,4
+Dunzo,dunzo,6
+Urban Company,urban-company,7
+Naver,naver,1
+Bridgewater Associates,bridgewater-associates,2
+Info Edge,info-edge,8
+Ola Cabs,ola,0
+MindTree,mindtree,4
+Viasat,viasat,2
+Zenefits,zenefits,21
+Innovaccer,innovaccer,4
+6sense,6sense,7
+Houzz,houzz,2
+Avalara,avalara,1
+FPT,fpt,3
+Rackspace,rackspace,1
+SoundHound,soundhound,3
+Grubhub,grubhub,3
+Peloton,peloton,3
+Turvo,turvo,2
+Gartner,gartner,3
+Aetion,aetion,1
+BlackStone,blackstone,2
+Argo AI,argo-ai,2
+GainSight,gainsight,1
+redbus,redbus,2
+Western Digital,western-digital,1
+Softwire,softwire,3
+Works Applications,works-applications,4
+NetEase,netease,2
+Zepto,zepto,28
+Udemy,udemy,7
+TuSimple,tusimple,4
+Fleetx,fleetx,1
+Geico,geico,21
+Directi,directi,9
+Mindtickle,mindtickle,4
+Zulily,zulily,2
+Gameskraft,gameskraft,6
+Ancestry,ancestry,0
+Meituan,meituan,1
+UKG,ukg,11
+Zappos,zappos,1
+HTC,htc,5
+Postmates,postmates,3
+Moloco,moloco,12
+Nielsen,nielsen,9
+Symantec,symantec,1
+Evernote,evernote,0
+spinny,spinny,6
+carwale,carwale,3
+Niantic,niantic,4
+Applied Intuition,applied-intuition,10
+VK,vk,13
+Quantcast,quantcast,1
+Freecharge,freecharge,3
+Fareye,fareye,0
+Drawbridge,drawbridge,1
+fourkites,fourkites,3
+Darwinbox,darwinbox,6
+Veritas,veritas,1
+Synology,synology,0
+TripleByte,triplebyte,1
+Dataminr,dataminr,2
+zeta suite,zeta-suite,2
+OLX,olx,2
+EY,ey,1
+WePay,wepay,0
+smartnews,smartnews,2
+Increff,increff,1
+Gilt Groupe,gilt-groupe,1
+CureFit,curefit,1
+sabre,sabre,0
+CARS24,cars24,7
+Mitsogo,mitsogo,16
+Revolut,revolut,12
+Otter.ai,otterai,5
+blinkit,blinkit,5
+ForUsAll,forusall,1
+Vimeo,vimeo,6
+DeltaX,deltax,3
+Odoo,odoo,3
+OKX,okx,2
+Goo,goo,0
+IIT Bombay,iit-bombay,1
+epiFi,epifi,1
+Whatnot,whatnot,10
+Fallible,fallible,1
+Netsuite,netsuite,2
+Machine Zone,machine-zone,2
+Chubb,chubb,4
+Flatiron Health,flatiron-health,1
+Strava,strava,1
+Yext,yext,2
+PTC,ptc,0
+Ford,ford,1
+Helix,helix,1
+Whatfix,whatfix,1
+BCG,bcg,10
+JTG,jtg,1
+DevRev,devrev,4
+NatWest,natwest,2
+ConsultAdd,consultadd,0
+Kickdrum,kickdrum,3
+UST,ust,1
+Gopuff,gopuff,2
+HiLabs,hilabs,3
+StackAdapt,stackadapt,3
+BuyHatke,buyhatke,3
+ZipRecruiter,ziprecruiter,3
+park+,park,1
+Navan,navan,3
+PubMatic,pubmatic,3
+McDonalds,mcdonalds,1
+Couchbase,couchbase,6
+instabase,instabase,3
+Wise,wise,4
+micro1,micro1,5
+Toutiao,toutiao,0
+Yatra,yatra,1
+ASUS,asus,0
+Acko,acko,4
+Canva,canva,2
+Newzera,newzera,0
+Coforge,coforge,0
+Kakao,kakao,2
+Lenskart,lenskart,1
+PlaySimple,playsimple,1
+Gap,gap,0
+Moengage,moengage,2
+BP,bp,2
+scaler,scaler,1
+observe.ai,observeai,2
+Code Studio,code-studio,1
+Kotak Mahindra Bank,kotak-mahindra-bank,1
+fivetran,fivetran,2
+Porter,porter,1
+Mobileye,mobileye,2
+CleverTap,clevertap,7
+GlassDoor,glassdoor,1
+Livspace,livspace,2
+Graviton,graviton,7
+Jingchi,jingchi,1
+Thales,thales,0
+Alphonso,alphonso,1
+Attentive,attentive,6
+BlackBuck,blackbuck,2
+BNP Paribas,bnp-paribas,1
+Scale AI,scale-ai,1
+Quantiphi,quantiphi,2
+Hike,hike,0
+Soroco,soroco,0
+Exl,exl,0
+Rokt,rokt,6
+ClearTax,cleartax,0
+Pine Labs,pine-labs,0
+Wissen Technology,wissen,2
+Bentley Systems,bentley-systems,0
+Syfe,syfe,5
+Junglee Games,junglee-games,1
+Cyntexa,cyntexa,5
+Airwallex,airwallex,1
+National Payments Corporation of India,national-payments-coorperation-india,2
+Poynt,poynt,1
+JD.com,jd,1
+Blend,blend,3
+EarnIn,earnin,6
+Fanatics,fanatics,1
+Clumio,clumio,0
+Ixigo,ixigo,1
+Noon,noon,1
+BookMyShow,bookmyshow,0
+Motorq,motorq,0
+Lauda,lauda,0
+WinZO,winzo,1
+Aon,aon,4
+INDmoney,indmoney,0
+Apna,apna,0
+ZIP,zip,3
+Codingmart,codingmart,0
+Qumulo,qumulo,0
+DTCC,dtcc,1
+SurveyMonkey,surveymonkey,0
+Cerner,cerner,2
+Ascend,ascend,1
+Xiaomi,xiaomi,0
+Pandora,pandora,0
+Mozilla,mozilla,0
+Affinity,affinity,1
+Turo,turo,0
+WeWork,wework,0
+Credit Suisse,credit-suisse,0
+Toyota,toyota,0
+DBS,dbs,0
+Maersk,maersk,1
+TripActions,tripactions,1
+Infor,infor,0
+Lund,lund,0
+Yugabyte,yugabyte,1
+nference,nference,1
+Amagi,amagi,0
+fynd,fynd,1
+Accelya,accelya,1
+Larsen & Toubro,larsen-toubro,2
+optym,optym,0
+Zenoti,zenoti,0
+HighRadius,highradius,0
+Hitachi,hitachi,0
+Nasdaq,nasdaq,1
+Petuum,petuum,0
+Smarkets,smarkets,0
+Radius,radius,1
+Amobee,amobee,0
+Cimpress,cimpress,0
+SIXT,sixt,1
+WheelsEye,wheelseye,0
+GSN Games,gsn-games,5
+Ivanti,ivanti,0
+Apollo.io,apolloio,4
+Purplle,purplle,1
+1Kosmos,1kosmos,1
+Zluri,zluri,2
+TA Digital,ta-digital,1
+OfferUp,offerup,0
+Mixpanel,mixpanel,2
+Coding Blocks,coding-blocks,0
+NICE,nice,0
+MobiKwik,mobikwik,0
+WatchGuard,watchguard,2
+Wingify,wingify,0
+Blue Origin,blue-origin,2
+Impetus,impetus,1
+Zemoso,zemoso,2
+Licious,licious,0
+bigbasket,bigbasket,0
+TIAA,tiaa,1
+Komprise,komprise,0
+Shipsy,shipsy,1
+Fiverr,fiverr,3
+Gojek,gojek,5
+AlphaGrep,alphagrep,0
+glovo,glovo,2
+chalo,chalo,1
+Glance,glance,0
+Mountblue,mountblue,0
+Highspot,highspot,1
+Cyware,cyware,1
+ShipRocket,shiprocket,0
+Bill.com,bill-com,0
+Discover Financial Services,discover,0
+MTS,mts,0
+Reliance Retails,reliance-retails,0
+Murex,murex,1
+Qualys,qualys,1
+Apptio,apptio,0
+KPIT,kpit,2
+NIO,nio,0
+Broadcom,broadcom,2
+Ultraleap,leap-motion,1
+IVP,ivp,2
+Paycom,paycom,2
+DailyHunt,dailyhunt,1
+Halodoc,halodoc,0
+Grid Dynamics,grid-dynamics,0
+Circle,circle,1
+Pega,pega,1
+Sberbank,sberbank,0
+TSMC,tsmc,0
+Loda,loda,0
+NewsBreak,newsbreak,2
+Bending Spoons,bending-spoons,2
+Tanium,tanium,2
+Hexaview,hexaview,0
+upstox,upstox,0
+Phenom,phenom,0
+Devsinc,devsinc,0
+Blue Yonder,blue-yonder,0
+Yubi,yubi,0
+Ramp,ramp-2,3
+Anthropic,anthropic,4
+Pickrr,pickrr,1
+MoneyLion,moneylion,1
+Nintendo,nintendo,0
+optimizely,optimizely,0
+RetailMeNot,retailmenot,1
+360,360,0
+Face++,face,0
+Voleon,voleon,0
+Jet.com,jet,0
+GSA Capital,gsa-capital,2
+CGI,cgi,0
+Trend Micro,trend-micro,1
+Odessa,odessa,0
+Copart,copart,0
+Quadeye,quadeye,0
+Liftoff,liftoff,4
+N26,n26,0
+Vodafone,vodafone,0
+Vonage,vonage,0
+ShopBack,shopback,0
+JetBrains,jetbrains,1
+Analytics quotient,analytics-quotient,2
+State Farm,state-farm,1
+Telstra,telstra,0
+Hexaware,hexaware,0
+Harman,harman,0
+Stackline,stackline,2
+Interactive Brokers,interactive-brokers,1
+Hertz,hertz,1
+TransUnion,transunion,0
+Genpact,genpact,1
+Mphasis,mphasis,0
+Coditas,coditas,0
+Xing,xing,1
+Broadridge,broadridge,0
+Tejas Networks,tejas-networks,0
+Fastenal,fastenal,1
+CVS Health,cvs-health,0
+Cogoport,cogoport,0
+Notion,notion,1
+Unstop,unstop,1
+CVTE,cvte,0
+Marvel,marvel,0
+Equinix,equinix,1
+SenseTime,sensetime,0
+FourSquare,foursquare,0
+Magic Leap,magic-leap,0
+Newgen,newgen,0
+NextJump,nextjump,1
+DataVisor,datavisor,0
+Marqeta,marqeta,2
+Vassar Labs,vassar-labs,0
+PharmEasy,pharmeasy,0
+Check Point,checkpoint,2
+ASML,asml,0
+BrowserStack,browserstack,1
+DeepMind,deepmind,1
+Shift Technology,shift-technology,1
+Edelweiss Group,edelweiss,1
+DataArt,dataart,1
+Joom,joom,0
+Ocado,ocado,0
+Akvelon,akvelon,0
+Globant,globant,1
+Unbxd,unbxd,1
+Vanguard,vanguard,0
+BOX8,box8,0
+Tally Solutions,tally-solutions,0
+Nuclei,nuclei,0
+Envoy,envoy,0
+Hiver,hiver,0
+AllinCall,allincall,1
+Alten,alten,1
+John Deere,john-deere,0
+Sonatus,sonatus,1
+Macquarie Group,macquarie-group,0
+Mobisy,mobisy,1
+BharatPe,bharatpe,0
+Axis Bank,axis-bank,1
+FactWise,factwise,1
+CoinSwitch,coinswitch-kuber,1
+FreeWheel,freewheel,0
+Zuora,zuora,0
+PIMCO,pimco,0
+BILL Holdings,billcom,0
+Schrodinger,schrodinger,0
+MediaTek,mediatek,0
+Clearwater Analytics,clearwater-analytics,0
+Neusoft,neusoft,0
+Genesys,genesys,0
+Ansys,ansys,0
+Workiva,workiva,0
+Figma,figma,1
+Alarm.com,alarmcom,0
+Clover,clover,0
+Shutterfly,shutterfly,0
+TomTom,tomtom,4
+Ticketmaster,ticketmaster,0
+Enfusion,enfusion,0
+FedEx,fedex,0
+Dremio,dremio,0
+Applied Materials,applied-materials,0
+Vymo,vymo,0
+Justworks,justworks,1
+Andela,andela,1
+Celigo,celigo,0
+G-Research,g-research,0
+Coupa,coupa,1
+Valeo,valeo,0
+Safaricom,safaricom,0
+VNG,vng,0
+Tata 1mg,1mg,0
+ajio,ajio,0
+Moneyview,moneyview,0
+Auriga,auriga,1
+NTT Data,ntt-data,0
+Delivery Hero,delivery-hero,0
+ION,ion,0
+Standard Chartered,standard-chartered,0
+BYJU'S,byjus,0
+MTX,mtx,0
+QBurst,qburst,0
+DotPe,dotpe,0
+OCI,oci,0
+ShopUp,shopup,0
+Sentry,sentry,2
+Experian,experian,0
+Upwork,upwork,0
+Eightfold,eightfoldai,0
+SingleStore,singlestore,2
+MishiPay,mishipay,1
+medibuddy,medibuddy,0
+Impact Analytics,impact-analytics,1
+NPCI,npci,1
+Woven by Toyota,woven-by-toyota,1
+BT Group,bt-group,1
+Bungie,bungie,0
+Conviva,conviva,0
+SoftwareOne,softwareone,0
+Pramp,pramp,0
+Epsilon,epsilon,0
+Zocdoc,zocdoc,1
+Esri,esri,0
+Lucid Software,lucid-software,0
+Appian,appian,0
+CME Group,cme-group,3
+Bidgely,bidgely,0
+Docker,docker,0
+Kuaishou,kuaishou,0
+Continental,continental,0
+Egnyte,egnyte,0
+Crossover,crossover,0
+MachineZone,machinezone,1
+Rally Health,rally-health,1
+Motorola Mobility,motorola,0
+Subex,subex,0
+BlackBerry,blackberry,0
+Cockroach Labs,cockroach-labs,2
+RingCentral,ringcentral,0
+GlobalLogic,globallogic,2
+Clever,clever,0
+American Airlines,american-airlines,1
+Epic Games,epic-games,1
+ABBYY,abbyy,0
+Schneider Electric,schneider-electric,1
+Chronus,chronus,0
+Home Depot,home-depot,0
+Finra,finra,0
+BitDefender,bitdefender,0
+peak6,peak6,2
+IQVIA,iqvia,0
+Coveo,coveo,2
+Foodpanda,foodpanda,0
+HEB,heb,0
+GammaStack,gammastack,0
+Elastic NV,elastic,0
+Dayforce,ceridian,0
+BeaconFire,beaconfire,0
+Attentive AI,attentive-ai,0
+NielsenIQ,nielseniq,0
+Jeavio,jeavio,1
+AiDash,aidash,0
+Anyscale,anyscale,1
+Polar,polar,1
+SailPoint Technologies,sailpoint-technologies,0
+Flexera,flexera,2
+Tradeshift,tradeshift,0
+McKesson,mckesson,0
+CreditEase,creditease,0
+Tracxn,tracxn,1
+Qubole,qubole,0
+Arm Holdings,arm,0
+Fidessa,fidessa,1
+Cybage,cybage,0
+Quorum,quorum,0
+Red Hat,red-hat,0
+Laserfiche,laserfiche,0
+Nomura Holdings,nomura,0
+DJI,dji,1
+AppLovin,applovin,1
+Kensho Technologies,kensho-technologies,0
+Accolade,accolade,0
+Toppr,toppr,0
+Lendingkart Technologies,lendingkart,1
+AllState,allstate,0
+LendingClub,lendingclub,0
+Procore,procore,0
+Mercedes Benz,mercedes-benz,0
+Cisco Meraki,cisco-meraki,0
+Amplitude,amplitude,1
+Intercom,intercom,1
+Trexquant,trexquant,5
+Ubisoft,ubisoft,0
+FICO,fico,1
+CarGurus,cargurus,0
+Practo,practo,1
+CTS,cts,0
+Binance,binance,0
+Software AG,software-ag,0
+XYZ,xyz,0
+Tata Group,tata,0
+Aptiv,aptiv,0
+Chegg,chegg,0
+Harness,harness,3
+mentor graphics,mentor-graphics,0
+Trimble,trimble,0
+Proofpoint,proofpoint,0
+myKaarma,mykaarma,1
+Here Technologies,here,0
+ConnectWise,connectwise,0
+CDK Global,cdk-global,0
+ANZ,anz,0
+SpaceX,spacex,1
+Tech Mahindra,tech-mahindra,5
+D2L,d2l,0
+Infinera,infinera,0
+Roche,roche,0
+Appsflyer,appsflyer,0
+lacework,lacework,1
+OneTrust,onetrust,0
+NerdWallet,nerdwallet,1
+Lutron,lutron,0
+Benchling,benchling,0
+Motorola Solutions,motorola-solutions,0
+Quikr,quikr,0
+Matterport,matterport,0
+Susquehanna International Group,susquehanna-international-group,0
+Liberty Mutual,liberty-mutual,1
+LivePerson,liveperson,0
+Airtable,airtable,0
+Acorns,acorns,1
+Kaspersky,kaspersky,0
+BirdEye,birdeye,0
+10X Genomics,10x-genomics,0
+Times Internet,times-internet,0
+PayPal Honey,honey,1
+Rupeek,rupeek,0
+Traveloka,traveloka,1
+Clutter,clutter,1
+People.ai,peopleai,0
+Egen,egen,0
+Deqode,deqode,0
+TEKSystems,teksystems,0
+NoBroker,nobroker,0
+Caastle,caastle,0
+SambaNova,sambanova,1
+Sophos,sophos,0
+Sea,sea,0
+Postman,postman,1
+NinjaCart,ninjacart,0
+BJIT,bjit,0
+SoftServe,softserve,0
+Trendyol,trendyol,0
+Mapbox,mapbox,1
+GEP,gep,0
+Whole Foods,whole-foods,0
+Jerry,jerry,0
+Brillio,brillio,1
+DXC Technology,dxc,0
+Incture Technologies,incture,0
+Zeotap,zeotap,0
+Netcracker Technology,netcracker-technology,1
+Motional,motional,0
+Pluang,pluang,0
+CEDCOSS,cedcoss,0
+Brane,brane,0
+eLitmus,elitmus,1
+Innowise,innowise,0
+Dassault Sysètmes,dassault-sysetmes,1
+Moonshot AI,moonshot-ai,0
