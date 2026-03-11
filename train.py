@@ -78,12 +78,17 @@ def select_top1_target(labels):
     return torch.stack(batch_targets)
 
 # Training loop
-def train_lstm_top1(model, train_loader, val_loader, num_epochs=10, lr=1e-4, device=None):
+def train_lstm_top1(model, train_loader, val_loader, num_epochs=10, lr=1e-4, device=None,
+                    factor=0.1, patience=15, min_lr=1e-8):
     if device is None:
         device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
     model.to(device)
     optimizer = optim.Adam(model.parameters(), lr=lr)
     criterion = nn.CrossEntropyLoss()  # single-label loss
+
+    scheduler = optim.lr_scheduler.ReduceLROnPlateau(optimizer, mode='min',
+                                                    factor=factor, patience=patience,
+                                                    min_lr=min_lr)
 
     # Lists to store loss per epoch
     train_losses = []
@@ -132,6 +137,8 @@ def train_lstm_top1(model, train_loader, val_loader, num_epochs=10, lr=1e-4, dev
         val_losses.append(avg_val_loss)
         val_top1_acc = correct_top1 / total_samples
         val_top1_accs.append(val_top1_acc)
+
+        scheduler.step(avg_val_loss)
 
         print(f"Epoch [{epoch+1}/{num_epochs}] "
               f"Train Loss: {avg_train_loss:.4f} "

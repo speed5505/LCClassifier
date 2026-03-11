@@ -6,7 +6,7 @@ LSTM + Fully Connected (FC) model for sequence classification.
 The model consists of an LSTM layer followed by dropout, then a fully connected layer with sigmoid multiclass loss.
 """
 class LSTMFC(nn.Module):
-    def __init__(self, embedding_dim, hidden_dim, output_dim, embedding_matrix, num_layers=1, dropout=0.5):
+    def __init__(self, embedding_dim, hidden_dim, output_dim, embedding_matrix, num_layers=1, dropout=0.75):
         super().__init__()
 
         self.embedding = nn.Embedding.from_pretrained(embedding_matrix, freeze=True, padding_idx=0)
